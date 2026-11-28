@@ -7,6 +7,8 @@ and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-11-28
+
 ### Added
 
 - A printed top lid for the acrylic column (`lid/column_lid.scad`), adapted from
@@ -40,6 +42,7 @@ and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   only those matching a glob: the reactor in half section from the front, and the lid in print
   orientation
 - The GPL-3.0-or-later licence
+- `CITATION.cff`, which Zenodo reads for the archived releases
 
 ### Changed
 
