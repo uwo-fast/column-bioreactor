@@ -11,6 +11,9 @@ and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 - The Zenodo concept DOI, 10.5281/zenodo.24639559, in `CITATION.cff` and as a README badge.
   v0.1.0 is the first archived release
+- `column_sampler_seals()` draws the sampler foot's two o-rings, the 4 × 1.5 riser o-ring in the
+  foot bore and the face seal under the flange, from turbidity-sensor v0.6.0. The reactor draws them,
+  and its section shows their cut faces in black
 
 ### Fixed
 

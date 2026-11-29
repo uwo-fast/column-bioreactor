@@ -42,6 +42,13 @@ module column_sampler() {
   sampler_bought();
 }
 
+// The two o-rings fitted at assembly, each at its free cross-section: the 4 x 1.5 riser o-ring in its
+// gland in the foot bore, and the face seal in the groove under the foot's flange
+module column_sampler_seals() {
+  $fn = 64;
+  color("Black") foot_seals();
+}
+
 // The riser, length l, hanging from its top end
 module column_sampler_riser(l) {
   color("Silver") translate([0, 0, sampler_riser_top_z() - l]) difference() {
