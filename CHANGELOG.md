@@ -12,6 +12,11 @@ and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - The Zenodo concept DOI, 10.5281/zenodo.24639559, in `CITATION.cff` and as a README badge.
   v0.1.0 is the first archived release
 
+### Fixed
+
+- The `reactor.scad` header named `pocket_depth` and `riser_l` as the inputs to set. The inputs
+  are `pocket_depth_set` and `riser_l_set`; the other two are calculated
+
 ## [0.1.0] - 2026-11-28
 
 ### Added

@@ -10,9 +10,9 @@
  *
  * - culture_ml: the culture volume, which top-ups maintain.
  * - headspace: target distance from the culture surface to the underside of the panel, for foam.
- * - pocket_depth: undef (the default) calculates it from the two inputs above. Set it to build for
- *   a lid already printed; the headspace is then whatever that depth leaves.
- * - riser_l: undef cuts the riser so that its open end is at the culture mid-depth. Set it to
+ * - pocket_depth_set: undef (the default) calculates the pocket depth from the two inputs above.
+ *   Set it to build for a lid already printed; the headspace is then whatever that depth leaves.
+ * - riser_l_set: undef cuts the riser so that its open end is at the culture mid-depth. Set it to
  *   check a riser already cut.
  *
  * Only the hard limits stop the build: headspace under headspace_min, less than inlet_cover_min of

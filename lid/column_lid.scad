@@ -9,9 +9,10 @@
  * every variant (scripts/build-lids.sh), and reactor.scad includes this file to draw the lid at the
  * depth the culture requires.
  *
- * The column is a clear acrylic tube with a radially bolted flange at each end. The column flange
- * has the o-ring in a groove in its face, so this lid seals by clamping against it. The lid is a
- * flat flange that the bolts pass through, with a plain plug below it that fits into the bore and
+ * The column is a clear acrylic tube with a flange at each end. The lid bolts to the top flange,
+ * with the bolts on a bolt circle and parallel to the column axis. The column flange has the
+ * o-ring in a groove in its face, so this lid seals by clamping against it. The lid is a flat
+ * flange that the bolts pass through, with a plain plug below it that fits into the bore and
  * centres the lid, as the jar lid plug does in the jar mouth. The plate is 18 mm thick like the
  * jar lid (an 8 mm flange and a 10 mm plug), because the bayonet pins are designed for that panel.
  * This way the printed pins and blanks from open-source-bioreactor fit these ports unchanged.
@@ -138,7 +139,7 @@ assert(
 
 echo(str(
   "column lid: ", variant, "; ", flange_od, " mm across, ", bolt_count, " x ", bolt_hole, " mm holes on ",
-  bolt_circle, " mm; a ", flange_thickness, " mm flange over a ",
+  bolt_circle, " mm; ", flange_thickness, " mm flange over a ",
   pocketed
     ? str(
       "cup of ", plug_r * 2, " mm in the ", tube_id, " mm bore, ", pocket_r * 2, " mm inside, its ", plate,
