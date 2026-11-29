@@ -138,7 +138,7 @@ assert(
 
 echo(str(
   "column lid: ", variant, "; ", flange_od, " mm across, ", bolt_count, " x ", bolt_hole, " mm holes on ",
-  bolt_circle, " mm; a ", flange_thickness, " mm flange over a ",
+  bolt_circle, " mm; ", flange_thickness, " mm flange over a ",
   pocketed
     ? str(
       "cup of ", plug_r * 2, " mm in the ", tube_id, " mm bore, ", pocket_r * 2, " mm inside, its ", plate,
