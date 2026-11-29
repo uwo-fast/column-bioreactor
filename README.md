@@ -1,5 +1,7 @@
 # column-bioreactor
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24639559.svg)](https://doi.org/10.5281/zenodo.24639559)
+
 An acrylic column bioreactor. The repository models the column as measured, a printed top lid that
 replaces the plain acrylic disc, and the assembled reactor with the turbidity-sensor sampler case
 mounted on the lid. The lid has the same bayonet ports as the jar reactor in
