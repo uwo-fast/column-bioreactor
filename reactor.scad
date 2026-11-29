@@ -136,6 +136,7 @@ module reactor() {
     column_sampler();
     column_sampler_riser(riser_l);
   }
+  half("Black") translate([0, 0, panel_z]) column_sampler_seals();
 }
 
 if (show == "assembly" || show == "section") {
